@@ -1,0 +1,54 @@
+{
+  "version": "2026-W50",
+  "syncedAt": "2026-12-11T09:00:00Z",
+  "trends": [
+    {
+      "id": "trend-budget",
+      "tag": "r/memes",
+      "score": "51.4k",
+      "emoji": "📊",
+      "template": "side",
+      "title": { "en": "December Budget Illusion", "zh": "圣诞“预算幻觉” vs 银行卡现实", "es": "La ilusión del presupuesto navideño" },
+      "description": { "en": "Promising to save money in December vs buying random gadgets by the 11th.", "zh": "月初信誓旦旦要年底攒钱，结果 12 月 11 号银行卡余额直接清零。", "es": "Prometer ahorrar en diciembre y comprar cosas innecesarias antes del día 11." },
+      "left": { "en": "My Dec 1st Budget Plan", "zh": "12 月 1 号的理性省钱计划", "es": "Presupuesto del 1 de dic" },
+      "right": { "en": "Bank Account on Dec 11th", "zh": "12 月 11 号的银行卡余额", "es": "Cuenta el 11 de dic" },
+      "source": "https://www.reddit.com/r/memes/"
+    },
+    {
+      "id": "trend-dark",
+      "tag": "r/me_irl",
+      "score": "44.9k",
+      "emoji": "🌑",
+      "template": "social",
+      "title": { "en": "Pitch Black at 4:42 PM", "zh": "下午四点天全黑引发的生物钟紊乱", "es": "Oscuro a las 4:42 PM" },
+      "description": { "en": "Walking out of work thinking it is midnight when it is not even 5 PM.", "zh": "下班抬头看天以为已经凌晨两点，看一眼手机才下午 4:42。", "es": "Salir del trabajo pensando que es medianoche y aún no son las cinco." },
+      "left": { "en": "Time to sleep 🌑", "zh": "夜深了该睡觉了 🌑", "es": "Hora de dormir 🌑" },
+      "right": { "en": "Wait… it’s 4:42 PM 📱", "zh": "等等……才下午 4:42 📱", "es": "Espera… son las 4:42 📱" },
+      "source": "https://www.reddit.com/r/me_irl/"
+    },
+    {
+      "id": "trend-review",
+      "tag": "r/technology",
+      "score": "37.2k",
+      "emoji": "📈",
+      "template": "compare",
+      "title": { "en": "Year-End Review Buzzword Bingo", "zh": "年底全员“年终总结黑话造词大赛”", "es": "Palabras de moda en la evaluación anual" },
+      "description": { "en": "Turning three minor bug fixes into an AI-driven paradigm shift.", "zh": "实际只改了三个按钮颜色，在年终 PPT 里写成“打通全链路视觉交互闭环”。", "es": "Convertir tres arreglos menores en un cambio de paradigma impulsado por IA." },
+      "left": { "en": "Actual work: fixed 3 CSS buttons 🔧", "zh": "实际工作：改了三个按钮颜色 🔧", "es": "Trabajo real: arreglé 3 botones 🔧" },
+      "right": { "en": "Slide deck: led an AI paradigm 🚀", "zh": "总结 PPT：打通全链路视觉闭环 🚀", "es": "Presentación: lideré un paradigma IA 🚀" },
+      "source": "https://www.reddit.com/r/technology/"
+    },
+    {
+      "id": "trend-dinner",
+      "tag": "r/funny",
+      "score": "33.8k",
+      "emoji": "🎧",
+      "template": "stack",
+      "title": { "en": "Holiday Dinner Small-Talk Survival", "zh": "节日聚会“亲戚灵魂三连问”防御战", "es": "Sobrevivir a la cena festiva" },
+      "description": { "en": "Chewing faster so nobody can ask about your career or relationship status.", "zh": "只要我埋头干饭的速度够快，关于对象和工资的问题就追不上我。", "es": "Masticar rápido para que nadie pregunte por tu carrera o pareja." },
+      "left": { "en": "❓💍💼 ➜ 🎧🍗 ➜ 😶‍🌫️", "zh": "❓💍💼 ➜ 🎧🍗 ➜ 😶‍🌫️", "es": "❓💍💼 ➜ 🎧🍗 ➜ 😶‍🌫️" },
+      "right": { "en": "Nodding politely while chewing faster", "zh": "只要埋头干饭够快，问题就追不上我", "es": "Asintiendo mientras mastico más rápido" },
+      "source": "https://www.reddit.com/r/funny/"
+    }
+  ]
+}
