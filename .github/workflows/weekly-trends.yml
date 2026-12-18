@@ -1,0 +1,35 @@
+name: Refresh weekly Reddit trends
+
+on:
+  schedule:
+    - cron: '0 8 * * 5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-trends
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Fetch this week's Reddit top posts
+        run: node scripts/update-trends.mjs
+      - name: Commit the trend pack
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/trends.json
+          if git diff --cached --quiet; then
+            echo "Trend pack is unchanged."
+          else
+            git commit -m "chore: refresh weekly meme trends"
+            git push
+          fi
